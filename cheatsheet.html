@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>考前一页纸速查表 · CET-6 考前急救小站</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/cet6.css">
+</head>
+<body data-page="cheatsheet">
+  <div class="reading-bar"><div class="reading-bar-fill" id="reading-fill"></div></div>
+  <div class="ambient-avatar" aria-hidden="true"></div>
+  <div class="scrim" id="scrim"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="主导航">
+    <a class="side-head" href="index.html">
+      <div class="brand-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v17H4.5A2.5 2.5 0 0 0 2 22V5.5Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v17h7.5a2.5 2.5 0 0 1 2.5 2V5.5Z"/><path d="M6 8h3M15 8h3M15 12h3" stroke="#f0a468"/></svg></div>
+      <div>
+        <div class="brand-title">CET-6 · 考前急救小站</div>
+        <div class="brand-sub">43H SPRINT · 2019–2026</div>
+      </div>
+    </a>
+
+    <nav class="side-nav">
+      <div class="side-group">
+        <div class="side-group-title">核心讲义（00–06）</div>
+        <a class="nav-link " href="index.html"><span class="nav-num">00</span><span>总览与43小时剧本</span></a><a class="nav-link " href="ch01.html"><span class="nav-num">01</span><span>七年真题规律与分布</span></a><a class="nav-link " href="ch02.html"><span class="nav-num">02</span><span>26个万能作文句式库</span></a><a class="nav-link " href="ch03.html"><span class="nav-num">03</span><span>写作技巧与一招鲜模板</span></a><a class="nav-link " href="ch04.html"><span class="nav-num">04</span><span>翻译7大核心技巧与兜底</span></a><a class="nav-link " href="ch05.html"><span class="nav-num">05</span><span>翻译18句式与50高频词块</span></a><a class="nav-link " href="ch06.html"><span class="nav-num">06</span><span>阅读·听力·选词保命卡</span></a>
+      </div>
+
+      <div class="side-group">
+        <div class="side-group-title">考前交互演练工具</div>
+        <a class="nav-link " href="drill.html">
+          <span class="nav-num">✎</span><span>写译默写实战工坊</span><span class="nav-badge">10</span>
+        </a>
+        <a class="nav-link " href="bank.html">
+          <span class="nav-num">Q</span><span>避坑与真题自测库</span><span class="nav-badge">36</span>
+        </a>
+        <a class="nav-link is-active" href="cheatsheet.html">
+          <span class="nav-num">∑</span><span>考前一页纸速查表</span><span class="nav-badge">32</span>
+        </a>
+      </div>
+      
+      <div class="side-group">
+        <div class="side-group-title">本页目录</div>
+        <a class="nav-link toc-link" href="#cs-writing">Top 15 万能作文骨架</a>
+<a class="nav-link toc-link" href="#cs-trans">Top 15 高频翻译句型</a>
+<a class="nav-link toc-link" href="#cs-conn-pit">逻辑衔接与10大避坑红线</a>
+      </div>
+    </nav>
+
+    <div class="side-foot">
+      <div class="mini-progress-row">
+        <span>本页进度</span>
+        <span id="minipct">0%</span>
+      </div>
+      <div class="mini-track"><div class="mini-bar" id="minibar"></div></div>
+      <div class="side-meta">12.12 15:00 开考 · 40套真题精炼 · 目标 425+</div>
+      <a class="author-card" href="https://github.com/CidneyAurum" target="_blank" rel="noopener">
+        <img class="author-avatar" src="assets/avatar-icon.jpg" alt="CidneyAurum">
+        <div class="author-info">
+          <div class="author-name"><span>CidneyAurum</span><span>↗</span></div>
+          <div class="author-sub">GitHub · CET-6 冲刺小站</div>
+        </div>
+      </a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="打开目录" title="打开目录">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+        <div class="crumb">
+          <a href="index.html">CET-6 · 考前急救小站</a>
+          <span class="crumb-sep">/</span>
+          <span class="crumb-cur">考前一页纸速查表</span>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <a class="top-link" href="drill.html" title="写译默写实战工坊">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          <span class="top-link-label">写译工坊</span>
+        </a>
+        <a class="top-link" href="bank.html" title="避坑与真题自测库">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
+          <span class="top-link-label">自测题库</span>
+        </a>
+        <a class="top-link" href="cheatsheet.html" title="考前一页纸速查表">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span class="top-link-label">一页速查</span>
+        </a>
+        <button class="icon-btn" id="print-btn" aria-label="打印或导出 PDF" title="打印或导出 PDF">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        </button>
+        <button class="icon-btn" id="theme-btn" aria-label="切换深色模式" title="切换深色模式"></button>
+      </div>
+    </header>
+
+    <main class="page prose wide">
+      
+    <div class="chapter-head">
+      <div class="chapter-kicker">ONE-PAGE CHEATSHEET · 12.12 进考场前最后 10 分钟速览</div>
+      <h1>考前一页纸速查表（Top 15 作文 + Top 15 翻译 + 10 大避坑红线）</h1>
+      <p class="chapter-lead">
+        完整收纳手册第六章核心速查内容。点击右上角<strong>打印图标</strong>即可一键排版导出无侧边栏纯净 PDF，带到考场外临阵磨枪！
+      </p>
+    </div>
+
+    <h2 id="cs-writing">一、Top 15 万能作文骨架（考前必背）</h2>
+    <div class="sheet-grid">
+      <div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 01 · 首句扩写</h3>
+            <button class="copy-btn" type="button" data-copy="Whether it is [A], [B], or [C], these [统称] require [对策/品质] to navigate successfully.">复制</button>
+          </div>
+          <div class="sheet-formula">Whether it is <span class="slot">[A]</span>, <span class="slot">[B]</span>, or <span class="slot">[C]</span>, these <span class="slot">[统称]</span> require <span class="slot">[对策/品质]</span> to navigate successfully.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 02 · 首段隐喻</h3>
+            <button class="copy-btn" type="button" data-copy="As far as I am concerned, [品质] serves as both a compass for [个人] and a glue for [社会].">复制</button>
+          </div>
+          <div class="sheet-formula">As far as I am concerned, <span class="slot">[品质]</span> serves as both a compass for <span class="slot">[个人]</span> and a glue for <span class="slot">[社会]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 03 · 首段递进</h3>
+            <button class="copy-btn" type="button" data-copy="This [影响] is not limited to [短期], but extends to [长期], laying the groundwork for [目标].">复制</button>
+          </div>
+          <div class="sheet-formula">This <span class="slot">[影响]</span> is not limited to <span class="slot">[短期]</span>, but extends to <span class="slot">[长期]</span>, laying the groundwork for <span class="slot">[目标]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 04 · 首段双刃剑</h3>
+            <button class="copy-btn" type="button" data-copy="While [事物] offers numerous benefits like [优点], [做法] is essential to avoid potential hazards such as [隐患].">复制</button>
+          </div>
+          <div class="sheet-formula">While <span class="slot">[事物]</span> offers numerous benefits like <span class="slot">[优点]</span>, <span class="slot">[做法]</span> is essential to avoid potential hazards such as <span class="slot">[隐患]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 05 · 首段名言</h3>
+            <button class="copy-btn" type="button" data-copy="There is a famous saying that &quot;[名言]&quot;, which informs us that [寓意].">复制</button>
+          </div>
+          <div class="sheet-formula">There is a famous saying that &quot;<span class="slot">[名言]</span>&quot;, which informs us that <span class="slot">[寓意]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 06 · 首段图表</h3>
+            <button class="copy-btn" type="button" data-copy="As is demonstrated in the chart, the past [时间] have witnessed a sharp increase in [指标], from [A] to [B].">复制</button>
+          </div>
+          <div class="sheet-formula">As is demonstrated in the chart, the past <span class="slot">[时间]</span> have witnessed a sharp increase in <span class="slot">[指标]</span>, from <span class="slot">[A]</span> to <span class="slot">[B]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 07 · 主体过渡</h3>
+            <button class="copy-btn" type="button" data-copy="From my perspective, the reasons behind this phenomenon are worth exploring / not far to seek.">复制</button>
+          </div>
+          <div class="sheet-formula">From my perspective, the reasons behind this phenomenon are worth exploring / not far to seek.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 08 · 主体三维度</h3>
+            <button class="copy-btn" type="button" data-copy="On the personal level, ... On the social level, ... For the nation, ...">复制</button>
+          </div>
+          <div class="sheet-formula">On the personal level, ... On the social level, ... For the nation, ...</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 09 · 主体归因</h3>
+            <button class="copy-btn" type="button" data-copy="The main factor contributing to [现象] is [原因].">复制</button>
+          </div>
+          <div class="sheet-formula">The main factor contributing to <span class="slot">[现象]</span> is <span class="slot">[原因]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 10 · 主体万能块</h3>
+            <button class="copy-btn" type="button" data-copy="In the face of setbacks or failures, [品质] enables [群体] to keep going, learn from their mistakes, and build resilience.">复制</button>
+          </div>
+          <div class="sheet-formula">In the face of setbacks or failures, <span class="slot">[品质]</span> enables <span class="slot">[群体]</span> to keep going, learn from their mistakes, and build resilience.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 11 · 主体辩证</h3>
+            <button class="copy-btn" type="button" data-copy="How [事物] affects us depends on how we use it. If used wisely, it can [利]; if misused, it may [弊].">复制</button>
+          </div>
+          <div class="sheet-formula">How <span class="slot">[事物]</span> affects us depends on how we use it. If used wisely, it can <span class="slot">[利]</span>; if misused, it may <span class="slot">[弊]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 12 · 主体反面虚拟</h3>
+            <button class="copy-btn" type="button" data-copy="On the contrary, if [要素] were neglected or even destroyed, [群体] might [后果] in the end.">复制</button>
+          </div>
+          <div class="sheet-formula">On the contrary, if <span class="slot">[要素]</span> were neglected or even destroyed, <span class="slot">[群体]</span> might <span class="slot">[后果]</span> in the end.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 13 · 主体强调句</h3>
+            <button class="copy-btn" type="button" data-copy="It is [核心因素] that gives [结果] its lasting power / drives [变化] forward.">复制</button>
+          </div>
+          <div class="sheet-formula">It is <span class="slot">[核心因素]</span> that gives <span class="slot">[结果]</span> its lasting power / drives <span class="slot">[变化]</span> forward.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 14 · 结尾倒装</h3>
+            <button class="copy-btn" type="button" data-copy="Only when [群体] [行动] / Only in this way can we [目标].">复制</button>
+          </div>
+          <div class="sheet-formula">Only when <span class="slot">[群体]</span> <span class="slot">[行动]</span> / Only in this way can we <span class="slot">[目标]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">作文 15 · 结尾总结</h3>
+            <button class="copy-btn" type="button" data-copy="In conclusion, by [A], [B], and [C], [群体] can not only cope with [挑战] but also lay a solid foundation for [未来]. / We should maximize the benefits of [事物] while minimizing its potential harms.">复制</button>
+          </div>
+          <div class="sheet-formula">In conclusion, by <span class="slot">[A]</span>, <span class="slot">[B]</span>, and <span class="slot">[C]</span>, <span class="slot">[群体]</span> can not only cope with <span class="slot">[挑战]</span> but also lay a solid foundation for <span class="slot">[未来]</span>. / We should maximize the benefits of <span class="slot">[事物]</span> while minimizing its potential harms.</div>
+        </div>
+    </div>
+
+    <h2 id="cs-trans">二、Top 15 高频翻译句型（跨主题直接套用）</h2>
+    <div class="sheet-grid">
+      <div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 01 · 近年来</h3>
+            <button class="copy-btn" type="button" data-copy="In recent years, [主体] has witnessed vigorous development / achieved remarkable progress.">复制</button>
+          </div>
+          <div class="sheet-formula">In recent years, <span class="slot">[主体]</span> has witnessed vigorous development / achieved remarkable progress.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 02 · 随着……</h3>
+            <button class="copy-btn" type="button" data-copy="With the rapid development of [A] and the steady improvement of [B], [主句].">复制</button>
+          </div>
+          <div class="sheet-formula">With the rapid development of <span class="slot">[A]</span> and the steady improvement of <span class="slot">[B]</span>, <span class="slot">[主句]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 03 · 地理工程</h3>
+            <button class="copy-btn" type="button" data-copy="Located in [方位] of China with an average altitude / total length of [数据], [地名] is [定性].">复制</button>
+          </div>
+          <div class="sheet-formula">Located in <span class="slot">[方位]</span> of China with an average altitude / total length of <span class="slot">[数据]</span>, <span class="slot">[地名]</span> is <span class="slot">[定性]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 04 · 以……闻名</h3>
+            <button class="copy-btn" type="button" data-copy="Renowned for / Endowed with [特点], [主体] enjoys immense popularity worldwide.">复制</button>
+          </div>
+          <div class="sheet-formula">Renowned for / Endowed with <span class="slot">[特点]</span>, <span class="slot">[主体]</span> enjoys immense popularity worldwide.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 05 · 受……驱动</h3>
+            <button class="copy-btn" type="button" data-copy="Driven by / Propelled by [原因], [主体] has [结果].">复制</button>
+          </div>
+          <div class="sheet-formula">Driven by / Propelled by <span class="slot">[原因]</span>, <span class="slot">[主体]</span> has <span class="slot">[结果]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 06 · 流水句整合</h3>
+            <button class="copy-btn" type="button" data-copy="[主句], thereby improving [结果A] and promoting [结果B].">复制</button>
+          </div>
+          <div class="sheet-formula"><span class="slot">[主句]</span>, thereby improving <span class="slot">[结果A]</span> and promoting <span class="slot">[结果B]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 07 · 广泛应用</h3>
+            <button class="copy-btn" type="button" data-copy="[技术] has been widely applied in various fields, including [A], [B], and [C].">复制</button>
+          </div>
+          <div class="sheet-formula"><span class="slot">[技术]</span> has been widely applied in various fields, including <span class="slot">[A]</span>, <span class="slot">[B]</span>, and <span class="slot">[C]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 08 · 深度融合+新动能</h3>
+            <button class="copy-btn" type="button" data-copy="The deep integration of [A] and [B] is infusing fresh impetus into [领域].">复制</button>
+          </div>
+          <div class="sheet-formula">The deep integration of <span class="slot">[A]</span> and <span class="slot">[B]</span> is infusing fresh impetus into <span class="slot">[领域]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 09 · 政策举措</h3>
+            <button class="copy-btn" type="button" data-copy="In order to [目的], the government has introduced a series of policies / taken various measures to [行动].">复制</button>
+          </div>
+          <div class="sheet-formula">In order to <span class="slot">[目的]</span>, the government has introduced a series of policies / taken various measures to <span class="slot">[行动]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 10 · 成就总结</h3>
+            <button class="copy-btn" type="button" data-copy="This not only marks a huge advancement in [A], but also makes substantial contributions to [B].">复制</button>
+          </div>
+          <div class="sheet-formula">This not only marks a huge advancement in <span class="slot">[A]</span>, but also makes substantial contributions to <span class="slot">[B]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 11 · 发挥重要作用</h3>
+            <button class="copy-btn" type="button" data-copy="[主体] plays an important / vital role in [doing...].">复制</button>
+          </div>
+          <div class="sheet-formula"><span class="slot">[主体]</span> plays an important / vital role in <span class="slot">[doing...]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 12 · 文化与名著</h3>
+            <button class="copy-btn" type="button" data-copy="Since ancient times, [文化事物] has been universally regarded as [称号].">复制</button>
+          </div>
+          <div class="sheet-formula">Since ancient times, <span class="slot">[文化事物]</span> has been universally regarded as <span class="slot">[称号]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 13 · 文学作品</h3>
+            <button class="copy-btn" type="button" data-copy="Based on [背景], the novel depicts [故事], creating vivid images of [人物].">复制</button>
+          </div>
+          <div class="sheet-formula">Based on <span class="slot">[背景]</span>, the novel depicts <span class="slot">[故事]</span>, creating vivid images of <span class="slot">[人物]</span>.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 14 · 含蓄虚拟评价</h3>
+            <button class="copy-btn" type="button" data-copy="Without [历史事件], [历史成就] would not have been possible.">复制</button>
+          </div>
+          <div class="sheet-formula">Without <span class="slot">[历史事件]</span>, <span class="slot">[历史成就]</span> would not have been possible.</div>
+        </div>
+<div class="sheet">
+          <div class="pattern-top" style="margin-bottom:6px;">
+            <h3 style="margin:0;">翻译 15 · 民生收尾</h3>
+            <button class="copy-btn" type="button" data-copy="With the joint efforts of [A] and [B], [群体] will live a more convenient, healthier, and happier life.">复制</button>
+          </div>
+          <div class="sheet-formula">With the joint efforts of <span class="slot">[A]</span> and <span class="slot">[B]</span>, <span class="slot">[群体]</span> will live a more convenient, healthier, and happier life.</div>
+        </div>
+    </div>
+
+    <h2 id="cs-conn-pit">三、Top 10 逻辑衔接表达 &amp; 考场 10 大避坑红线</h2>
+    <div class="sheet-grid">
+      <div class="sheet">
+        <h3>高频逻辑衔接表达（替换单一 First / So / But）</h3>
+        <ul><li><strong>① 递进开篇</strong>：<code>First and foremost / For one thing... For another...</code></li>
+<li><strong>② 维度拓展</strong>：<code>Beyond the [A] aspect / In addition to...</code></li>
+<li><strong>③ 压轴递进</strong>：<code>Last but not least / Furthermore / More importantly</code></li>
+<li><strong>④ 因果衔接</strong>：<code>As a consequence / Hence / Thereby doing...</code></li>
+<li><strong>⑤ 转折让步</strong>：<code>By contrast / On the contrary / While... / Even so</code></li>
+<li><strong>⑥ 总结收尾</strong>：<code>In conclusion / To sum up / All in all</code></li></ul>
+      </div>
+      <div class="sheet">
+        <h3>考场保命口诀（阅读 · 听力 · 选词 · 翻译）</h3>
+        <ul>
+          <li><strong>听力红线</strong>：边听边直接涂卡 1；听糊了用 6 原则（两近都不选、两反选其一、重复多正确、包含就选大、主旨选抽象、违常理排除）。</li>
+          <li><strong>阅读倒序</strong>：仔阅 18m（主旨+转折+例上句）→ 长篇 16m（数字&gt;专名&gt;独特名词，2处同义锁定）→ 选词 6m（动&gt;形&gt;名&gt;副快速蒙满）。</li>
+          <li><strong>翻译降维</strong>：遇难词绝不留空/写拼音；<code>In recent years</code> 100% 配 <code>has/have done</code>；1 亿 = <code>100 million</code>，500 亿 = <code>50 billion</code>。</li>
+          <li><strong>作文红线</strong>：160–185 词；引号首句原样抄；留 5 分钟专查拼写、三单、双谓语、<code>to + doing</code>。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="table-wrap" style="margin-top:16px;">
+      <table>
+        <thead>
+          <tr><th>#</th><th>考场高频错句 / 误区</th><th>正确改写 / 避坑法则</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>1</strong></td><td><code>× In recent years, China developed...</code></td><td><code>✓ 必用现在完成时：In recent years, China has developed...</code></td></tr>
+<tr><td><strong>2</strong></td><td><code>× AI helps doctors, it improves accuracy.</code></td><td><code>✓ 杜绝逗号拼接：AI helps doctors, thereby improving accuracy.</code></td></tr>
+<tr><td><strong>3</strong></td><td><code>× Many institutions built nationwide.</code></td><td><code>✓ 无主句转被动：Many institutions have been built nationwide.</code></td></tr>
+<tr><td><strong>4</strong></td><td><code>× Only when can we learn...</code></td><td><code>✓ 只倒装主句：Only when we learn... can we succeed.</code></td></tr>
+<tr><td><strong>5</strong></td><td><code>× make contributions to build...</code></td><td><code>✓ 介词 to 接动名词：make contributions to building...</code></td></tr>
+<tr><td><strong>6</strong></td><td><code>× With economy develops rapidly...</code></td><td><code>✓ With 接名词，As 接句子：With the rapid development of...</code></td></tr>
+<tr><td><strong>7</strong></td><td><code>× While AI brings benefits, but it has risks.</code></td><td><code>✓ While 与 but 不连用：While AI brings benefits, it also poses risks.</code></td></tr>
+<tr><td><strong>8</strong></td><td><code>× aircrafts / equipments / informations</code></td><td><code>✓ 不可数/单复同形不加 s：aircraft / equipment / information</code></td></tr>
+<tr><td><strong>9</strong></td><td><code>× 英语大数“亿”换算错误</code></td><td><code>✓ 牢记换算：1亿=100 million；500亿=50 billion</code></td></tr>
+<tr><td><strong>10</strong></td><td><code>× 翻译遇到难词留空或生造拼音</code></td><td><code>✓ 启动降维意译法：用简单词讲清核心含义（如“做工精良”→ well-made）</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    
+      <nav class="chapter-nav" aria-label="专题跳转"><a class="prev" href="bank.html"><span class="cn-dir">← 上一专题</span><span class="cn-title">Q 避坑与真题自测库</span></a><a class="next" href="index.html"><span class="cn-dir">下一专题 →</span><span class="cn-title">00 · 返回总览首页</span></a></nav>
+    </main>
+
+    <footer class="site-footer">
+      <span>Compiled by <a href="https://github.com/CidneyAurum" target="_blank" rel="noopener">CidneyAurum</a> · CET-6 考前急救与写译表达小站</span>
+      <span>融合 2019–2026 四十套真题通用表达手册与 43 小时抢分方案</span>
+    </footer>
+  </div>
+
+  <button class="back-top" id="back-top" aria-label="回到顶部" title="回到顶部">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  
+  <script src="assets/cet6.js"></script>
+</body>
+</html>

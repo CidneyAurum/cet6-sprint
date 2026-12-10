@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>写作技巧与一招鲜模板 · CET-6 考前急救小站</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/cet6.css">
+</head>
+<body data-page="ch03">
+  <div class="reading-bar"><div class="reading-bar-fill" id="reading-fill"></div></div>
+  <div class="ambient-avatar" aria-hidden="true"></div>
+  <div class="scrim" id="scrim"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="主导航">
+    <a class="side-head" href="index.html">
+      <div class="brand-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v17H4.5A2.5 2.5 0 0 0 2 22V5.5Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v17h7.5a2.5 2.5 0 0 1 2.5 2V5.5Z"/><path d="M6 8h3M15 8h3M15 12h3" stroke="#f0a468"/></svg></div>
+      <div>
+        <div class="brand-title">CET-6 · 考前急救小站</div>
+        <div class="brand-sub">43H SPRINT · 2019–2026</div>
+      </div>
+    </a>
+
+    <nav class="side-nav">
+      <div class="side-group">
+        <div class="side-group-title">核心讲义（00–06）</div>
+        <a class="nav-link " href="index.html"><span class="nav-num">00</span><span>总览与43小时剧本</span></a><a class="nav-link " href="ch01.html"><span class="nav-num">01</span><span>七年真题规律与分布</span></a><a class="nav-link " href="ch02.html"><span class="nav-num">02</span><span>26个万能作文句式库</span></a><a class="nav-link is-active" href="ch03.html"><span class="nav-num">03</span><span>写作技巧与一招鲜模板</span></a><a class="nav-link " href="ch04.html"><span class="nav-num">04</span><span>翻译7大核心技巧与兜底</span></a><a class="nav-link " href="ch05.html"><span class="nav-num">05</span><span>翻译18句式与50高频词块</span></a><a class="nav-link " href="ch06.html"><span class="nav-num">06</span><span>阅读·听力·选词保命卡</span></a>
+      </div>
+
+      <div class="side-group">
+        <div class="side-group-title">考前交互演练工具</div>
+        <a class="nav-link " href="drill.html">
+          <span class="nav-num">✎</span><span>写译默写实战工坊</span><span class="nav-badge">10</span>
+        </a>
+        <a class="nav-link " href="bank.html">
+          <span class="nav-num">Q</span><span>避坑与真题自测库</span><span class="nav-badge">36</span>
+        </a>
+        <a class="nav-link " href="cheatsheet.html">
+          <span class="nav-num">∑</span><span>考前一页纸速查表</span><span class="nav-badge">32</span>
+        </a>
+      </div>
+      
+      <div class="side-group">
+        <div class="side-group-title">本页目录</div>
+        <a class="nav-link toc-link" href="#sec-steps">3.1 审题与黄金三段式</a>
+<a class="nav-link toc-link" href="#sec-upgrade">3.2 论证方法与四件套</a>
+<a class="nav-link toc-link" href="#sec-errors">3.3 6大病句避坑对照</a>
+<a class="nav-link toc-link" href="#sec-template">3.4 43小时一招鲜骨架</a>
+      </div>
+    </nav>
+
+    <div class="side-foot">
+      <div class="mini-progress-row">
+        <span>本页进度</span>
+        <span id="minipct">0%</span>
+      </div>
+      <div class="mini-track"><div class="mini-bar" id="minibar"></div></div>
+      <div class="side-meta">12.12 15:00 开考 · 40套真题精炼 · 目标 425+</div>
+      <a class="author-card" href="https://github.com/CidneyAurum" target="_blank" rel="noopener">
+        <img class="author-avatar" src="assets/avatar-icon.jpg" alt="CidneyAurum">
+        <div class="author-info">
+          <div class="author-name"><span>CidneyAurum</span><span>↗</span></div>
+          <div class="author-sub">GitHub · CET-6 冲刺小站</div>
+        </div>
+      </a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="打开目录" title="打开目录">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+        <div class="crumb">
+          <a href="index.html">CET-6 · 考前急救小站</a>
+          <span class="crumb-sep">/</span>
+          <span class="crumb-cur">03 · 写作技巧与一招鲜模板</span>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <a class="top-link" href="drill.html" title="写译默写实战工坊">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          <span class="top-link-label">写译工坊</span>
+        </a>
+        <a class="top-link" href="bank.html" title="避坑与真题自测库">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
+          <span class="top-link-label">自测题库</span>
+        </a>
+        <a class="top-link" href="cheatsheet.html" title="考前一页纸速查表">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span class="top-link-label">一页速查</span>
+        </a>
+        <button class="icon-btn" id="print-btn" aria-label="打印或导出 PDF" title="打印或导出 PDF">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        </button>
+        <button class="icon-btn" id="theme-btn" aria-label="切换深色模式" title="切换深色模式"></button>
+      </div>
+    </header>
+
+    <main class="page prose">
+      
+    <div class="chapter-head">
+      <div class="chapter-kicker">CHAPTER 03 · ESSAY STRATEGY & 43H SKELETON</div>
+      <h1>第三章：六级作文核心技巧与「一招鲜」全能模板</h1>
+      <p class="chapter-lead">
+        融合手册第三章「审题三步法 + 黄金三段配比 + 6 类病句对照」与 43 小时考场「一招鲜」保命骨架，25 分钟稳写 160–185 词零低级语法错。
+      </p>
+    </div>
+
+    <h2 id="sec-steps">3.1 审题立意与黄金三段式配比（150–200 词）</h2>
+    <div class="callout callout-tip">
+      <div class="callout-title">考场前 3 分钟「三步定盘法」</div>
+      <ol>
+        <li><strong>第一步定题型</strong>：原因/重要性论证、双面辩证（如 AI/社媒），还是提对策（how to / suggest measures）。</li>
+        <li><strong>第二步抓题眼</strong>：锁死「背景 + 主体 + 核心动作」（如 2026.06 卷1：全球化背景下 + 学生 + 通过理解传统文化培养文化自信）。</li>
+        <li><strong>第三步守红线</strong>：绝不脱离限定词泛泛而谈（如写 AI 与创造力，不可通篇只谈 AI 带来生活便利）。</li>
+      </ol>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>段落</th><th>黄金词数 / 句数</th><th>功能结构</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>第一段（开篇）</strong></td><td><strong>35–45 词</strong>（2–3 句）</td><td>抄写给定首句（或引出名言/图表）+ 1 句亮明立场或总体评价 + 1 句自然过渡句。</td></tr>
+          <tr><td><strong>第二段（主体）</strong></td><td><strong>85–110 词</strong>（5–7 句）</td><td>围绕 2–3 个清晰分论点展开，每点采用「主题句 + 简短解释或 1–2 句微案例」结构。</td></tr>
+          <tr><td><strong>第三段（收尾）</strong></td><td><strong>30–45 词</strong>（2 句）</td><td>第 1 句同义总结前文分论点（不照抄原句），第 2 句用 Only 部分倒装呼吁/展望。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="sec-upgrade">3.2 论证扩展与高分语言「四件套」</h2>
+    <ul>
+      <li><strong>三层面维度拆分法</strong>：遇到抽象品质或宏观现象没话说，按 <code>个人层面 (On the personal level) → 社会层面 (On the social level) → 国家/全球层面 (For the nation / On the global level)</code> 纵向切分。</li>
+      <li><strong>正面收益 + 反面假设对比</strong>：正面写完紧跟一句虚拟对比（<code>On the contrary, if ... were neglected, ... might ...</code>），论证厚度倍增。</li>
+      <li><strong>句式多样性「四件套」</strong>：全篇稳定嵌入 3–4 个结构即稳拿高档分——① 非限制性定语从句（<code>..., which ...</code>）、② 现在分词结果状语（<code>..., laying the groundwork for ...</code>）、③ 强调句（<code>It is ... that ...</code>）、④ <strong>Only 部分倒装句</strong>（<code>Only in this way can we ...</code>）。</li>
+      <li><strong>逻辑衔接升级</strong>：用 <code>First and foremost / Beyond... / Last but not least</code> 替代单一 First/Second/Third；用 <code>As a consequence / Hence / By contrast / Even so</code> 替代全篇 So / But。</li>
+    </ul>
+
+    <h2 id="sec-errors">3.3 写作 6 大高频病句对照（中式直译 vs. 地道改写）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>问题类型</th><th>常见中式直译 / 高频错句</th><th>地道高分改写</th><th>避坑要点</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>双谓语错误</strong></td><td><code>× The main factor contributes to this is over-reliance.</code></td><td><code>✓ The main factor contributing to this is over-reliance.</code></td><td>修饰动词改分词</td></tr>
+<tr><td><strong>单数名词裸奔</strong></td><td><code>× It has beneficial effect on kids.</code></td><td><code>✓ It has a beneficial effect / beneficial effects on kids.</code></td><td>加冠词或用复数</td></tr>
+<tr><td><strong>时态混用</strong></td><td><code>× In 2012, there are 100 million poor people.</code></td><td><code>✓ In 2012, there were nearly 100 million people in poverty.</code></td><td>过去年份用过去时</td></tr>
+<tr><td><strong>情感分词误用</strong></td><td><code>× Studying too long makes us feel disgusting.</code></td><td><code>✓ Studying too long makes us feel disgusted / exhausted.</code></td><td>人感到用 -ed</td></tr>
+<tr><td><strong>介词 to 后接原形</strong></td><td><code>× attach importance to stay humble</code></td><td><code>✓ attach importance to staying humble</code></td><td>介词 to 接动名词</td></tr>
+<tr><td><strong>中式动宾硬译</strong></td><td><code>× learn knowledge / open our eyes</code></td><td><code>✓ acquire knowledge / broaden our horizons</code></td><td>用固定动宾搭配</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="sec-template">3.4 43 小时考场终极「一招鲜」全能默写骨架</h2>
+    <p>如果最后两三天背不完 26 句，<strong>优先把下面这一套骨架默到肌肉记忆</strong>！5 秒匹配首句，直接套入第 2、3 段：</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>试卷 Directions 英文特征</th><th>第 1 段开头直接照套（替换方括号词）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>① <code>begins with the sentence "..."</code><br><span class="badge badge-amber">近8次100%考查</span></td><td><strong>一字不漏照抄引号里的原句！</strong> 紧接：<code>From my perspective, this statement makes good sense, and we should attach great importance to it.</code></td></tr>
+          <tr><td>② <code>comment on the phenomenon</code> + <code>suggest measures</code></td><td><code>Recently, the phenomenon that [简单句复述现象] has drawn wide public attention. To solve this problem effectively, we must first understand the real reasons behind it.</code></td></tr>
+          <tr><td>③ <code>essay on how to ...</code>（问题解决）</td><td><code>Recently, how to [抄题干 how to 后动词短语] has become a hot topic. From my perspective, there are several practical measures we can take to achieve this goal.</code></td></tr>
+          <tr><td>④ <code>on the saying "..."</code> / <code>whether A or B</code></td><td>名言：<code>The saying "[抄名言]" reveals a profound truth. From my perspective, this principle plays a vital role in our daily study and life.</code><br>选择：<code>When it comes to whether to [A] or [B], different people hold different views. As for me, [选定一边] is a wiser choice.</code></td></tr>
+          <tr><td>⑤ <code>based on the graph / chart</code></td><td><code>As is clearly shown in the chart, [主题词] experienced a steady rise/decline from [起点数] in [起点年] to [终点数] in [终点年]. Several factors can explain this trend.</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="pattern-card">
+      <div class="pattern-top">
+        <div class="pattern-badges"><span class="badge badge-teal">万能第 2 段 · 通用理由/影响版（约 90 词）</span></div>
+        <button class="copy-btn" type="button" data-copy="There are two main reasons behind this point. First and foremost, [论点1：对个人成长/效率/健康的积极影响，写2句简单主谓宾]. For example, [举1句身边大学生/自己备考的小例子]. In addition, [论点2：对未来职业/家庭/社会的长远意义，写2句简单句]. On the contrary, if people ignore this matter, they may face unnecessary trouble in the long run.">复制理由段</button>
+      </div>
+      <div class="pattern-en">There are two main reasons behind this point. First and foremost, <span class="slot">[论点1：对个人成长/效率/健康的积极影响，写2句简单主谓宾]</span>. For example, <span class="slot">[举1句身边大学生/自己备考的小例子]</span>. In addition, <span class="slot">[论点2：对未来职业/家庭/社会的长远意义，写2句简单句]</span>. On the contrary, if people ignore this matter, they may face unnecessary trouble in the long run.</div>
+    </div>
+
+    <div class="pattern-card">
+      <div class="pattern-top">
+        <div class="pattern-badges"><span class="badge badge-amber">万能第 2 段 · 措施/对策版（适用 how to，约 85 词）</span></div>
+        <button class="copy-btn" type="button" data-copy="Several practical steps can be taken to address this issue. Firstly, individuals should [个人每天能做的具体习惯], which lays a solid foundation for progress. Secondly, schools and families ought to [学校开课/营造氛围/父母引导]. Finally, the government can also play a helpful role by making clear rules and offering support.">复制措施段</button>
+      </div>
+      <div class="pattern-en">Several practical steps can be taken to address this issue. Firstly, individuals should <span class="slot">[个人每天能做的具体习惯]</span>, which lays a solid foundation for progress. Secondly, schools and families ought to <span class="slot">[学校开课/营造氛围/父母引导]</span>. Finally, the government can also play a helpful role by making clear rules and offering support.</div>
+    </div>
+
+    <div class="pattern-card">
+      <div class="pattern-top">
+        <div class="pattern-badges"><span class="badge badge-teal">万能第 3 段 · 总结 + 倡议 + Only 倒装（通杀，约 45 词）</span></div>
+        <button class="copy-btn" type="button" data-copy="On the whole, we can safely draw the conclusion that [核心观点同义改写] plays a crucial role in our lives. Therefore, it is high time that college students took practical action from now on. Only in this way can we embrace a brighter and more meaningful future.">复制结尾段</button>
+      </div>
+      <div class="pattern-en">On the whole, we can safely draw the conclusion that <span class="slot">[核心观点同义改写]</span> plays a crucial role in our lives. Therefore, it is high time that college students took practical action from now on. Only in this way can we embrace a brighter and more meaningful future.</div>
+      <div class="pattern-note"><strong>提示：</strong>去 <a href="drill.html">写译默写实战工坊（d01/d02）</a> 直接盲打 2 遍并自动检查 150–200 词数！</div>
+    </div>
+    
+      <nav class="chapter-nav" aria-label="专题跳转"><a class="prev" href="ch02.html"><span class="cn-dir">← 上一专题</span><span class="cn-title">02 · 26个万能作文句式库</span></a><a class="next" href="ch04.html"><span class="cn-dir">下一专题 →</span><span class="cn-title">04 · 翻译7大核心技巧与兜底</span></a></nav>
+    </main>
+
+    <footer class="site-footer">
+      <span>Compiled by <a href="https://github.com/CidneyAurum" target="_blank" rel="noopener">CidneyAurum</a> · CET-6 考前急救与写译表达小站</span>
+      <span>融合 2019–2026 四十套真题通用表达手册与 43 小时抢分方案</span>
+    </footer>
+  </div>
+
+  <button class="back-top" id="back-top" aria-label="回到顶部" title="回到顶部">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  
+  <script src="assets/cet6.js"></script>
+</body>
+</html>

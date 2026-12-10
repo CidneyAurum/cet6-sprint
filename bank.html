@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>避坑与真题自测库 · CET-6 考前急救小站</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/cet6.css">
+</head>
+<body data-page="bank">
+  <div class="reading-bar"><div class="reading-bar-fill" id="reading-fill"></div></div>
+  <div class="ambient-avatar" aria-hidden="true"></div>
+  <div class="scrim" id="scrim"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="主导航">
+    <a class="side-head" href="index.html">
+      <div class="brand-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v17H4.5A2.5 2.5 0 0 0 2 22V5.5Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v17h7.5a2.5 2.5 0 0 1 2.5 2V5.5Z"/><path d="M6 8h3M15 8h3M15 12h3" stroke="#f0a468"/></svg></div>
+      <div>
+        <div class="brand-title">CET-6 · 考前急救小站</div>
+        <div class="brand-sub">43H SPRINT · 2019–2026</div>
+      </div>
+    </a>
+
+    <nav class="side-nav">
+      <div class="side-group">
+        <div class="side-group-title">核心讲义（00–06）</div>
+        <a class="nav-link " href="index.html"><span class="nav-num">00</span><span>总览与43小时剧本</span></a><a class="nav-link " href="ch01.html"><span class="nav-num">01</span><span>七年真题规律与分布</span></a><a class="nav-link " href="ch02.html"><span class="nav-num">02</span><span>26个万能作文句式库</span></a><a class="nav-link " href="ch03.html"><span class="nav-num">03</span><span>写作技巧与一招鲜模板</span></a><a class="nav-link " href="ch04.html"><span class="nav-num">04</span><span>翻译7大核心技巧与兜底</span></a><a class="nav-link " href="ch05.html"><span class="nav-num">05</span><span>翻译18句式与50高频词块</span></a><a class="nav-link " href="ch06.html"><span class="nav-num">06</span><span>阅读·听力·选词保命卡</span></a>
+      </div>
+
+      <div class="side-group">
+        <div class="side-group-title">考前交互演练工具</div>
+        <a class="nav-link " href="drill.html">
+          <span class="nav-num">✎</span><span>写译默写实战工坊</span><span class="nav-badge">10</span>
+        </a>
+        <a class="nav-link is-active" href="bank.html">
+          <span class="nav-num">Q</span><span>避坑与真题自测库</span><span class="nav-badge">36</span>
+        </a>
+        <a class="nav-link " href="cheatsheet.html">
+          <span class="nav-num">∑</span><span>考前一页纸速查表</span><span class="nav-badge">32</span>
+        </a>
+      </div>
+      
+    </nav>
+
+    <div class="side-foot">
+      <div class="mini-progress-row">
+        <span>本页进度</span>
+        <span id="minipct">0%</span>
+      </div>
+      <div class="mini-track"><div class="mini-bar" id="minibar"></div></div>
+      <div class="side-meta">12.12 15:00 开考 · 40套真题精炼 · 目标 425+</div>
+      <a class="author-card" href="https://github.com/CidneyAurum" target="_blank" rel="noopener">
+        <img class="author-avatar" src="assets/avatar-icon.jpg" alt="CidneyAurum">
+        <div class="author-info">
+          <div class="author-name"><span>CidneyAurum</span><span>↗</span></div>
+          <div class="author-sub">GitHub · CET-6 冲刺小站</div>
+        </div>
+      </a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="打开目录" title="打开目录">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+        <div class="crumb">
+          <a href="index.html">CET-6 · 考前急救小站</a>
+          <span class="crumb-sep">/</span>
+          <span class="crumb-cur">避坑与真题自测库</span>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <a class="top-link" href="drill.html" title="写译默写实战工坊">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          <span class="top-link-label">写译工坊</span>
+        </a>
+        <a class="top-link" href="bank.html" title="避坑与真题自测库">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
+          <span class="top-link-label">自测题库</span>
+        </a>
+        <a class="top-link" href="cheatsheet.html" title="考前一页纸速查表">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span class="top-link-label">一页速查</span>
+        </a>
+        <button class="icon-btn" id="print-btn" aria-label="打印或导出 PDF" title="打印或导出 PDF">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        </button>
+        <button class="icon-btn" id="theme-btn" aria-label="切换深色模式" title="切换深色模式"></button>
+      </div>
+    </header>
+
+    <main class="page prose wide">
+      
+    <div class="chapter-head">
+      <div class="chapter-kicker">INTERACTIVE QUIZ · 36 QUESTIONS (16 PITFALLS + 20 REAL EXAM)</div>
+      <h1>考前避坑排雷与 2025.12 卷3 真题自测库</h1>
+      <p class="chapter-lead">
+        上半场刷 <strong>16 道写译高频语法/搭配/换算避坑单选</strong>，彻底清零低级扣分；下半场直接展开下方 <strong>2025.12 卷3 英文真题原文</strong>，在线交互刷完仔阅 Q46–55 与长篇匹配 Q36–45（支持错题筛选与秒杀解析）。
+      </p>
+    </div>
+
+    <div class="callout callout-note">
+      <div class="callout-title">📖 2025.12 卷3 真题阅读原文折叠区（做阅读自测时点开对照！）</div>
+      <details style="margin:8px 0;">
+        <summary>展开 · Passage One 原文：Mindfulness &amp; Attention Economy（对应 Q46–50，共 9 段）</summary>
+        <div class="details-body passage-box"><p><span class="para-tag">P1</span>Mindfulness has been shown to have a number of meaningful health benefits—it can help reduce anxiety and promote healing in those suffering from chronic illness.</p>
+<p><span class="para-tag">P2</span>The practice is based on an insight first described in ancient Buddhist texts that human beings have the capacity to observe experience without being caught up in it. This means simply that it is possible to observe ourselves having a craving, or a happy thought, or even a scary emotion, without reacting in the moment in a way that amplifies the feeling or sends the mind spiraling off into thinking about old memories or anticipating events.</p>
+<p><span class="para-tag">P3</span>This practice of mindfulness can help calm the mind and the body as we learn not to react to experience with likes and dislikes or judgments of good and bad. It does not make us cold or indifferent but more fully present.</p>
+<p><span class="para-tag">P4</span>One of the challenges of practicing mindfulness in our contemporary world is that there has been a profound transformation in human attention. The artist Jenny Odell argues that in our “ attention economy&quot; human attention has been transformed into a commodity that big corporations buy and sell. This economy rests on a technological revolution of mobile phones and social media that makes it possible for corporations to target our attention with their content at every moment.</p>
+<p><span class="para-tag">P5</span>The devices most people use are a perpetual diversion from the present moment. The result is that it can feel as though our ability to focus , and be fully present, has been stolen. But mindfulness can help us resist the attention economy and relish the things that make life special, like being together with those we love.</p>
+<p><span class="para-tag">P6</span>Most mindfulness research focuses on the individual benefits of the practice, but some scholars assert that we can not only practice mindfulness for ourselves but also practice it for others. It can help us build stronger, healthier relationships.</p>
+<p><span class="para-tag">P7</span>The sad truth is that living in the attention economy, most of us have become bad listeners. However, just as it is possible to watch ourselves having an experience without reacting, it&#x27;s possible to watch another person have an experience without getting tied up in reactivity and judgment.</p>
+<p><span class="para-tag">P8</span>The gift of mindfulness is a practice of listening with compassion to others describe their experiences. To give this gift means putting away your phone, turning off social media, and setting aside other common distractions. It means practicing being fully present in another person&#x27;s presence and listening to them with complete attention without judgment, while resisting the urge to make the interaction about you.</p>
+<p><span class="para-tag">P9</span>If we judge the value of gifts based on their price, this gift may seem worthless, but in a distracted world, it is a precious one.</p></div>
+      </details>
+      <details style="margin:8px 0;">
+        <summary>展开 · Passage Two 原文：Captcha &amp; The Turing Test（对应 Q51–55，共 7 段）</summary>
+        <div class="details-body passage-box"><p><span class="para-tag">P1</span>The other day I had to log into a service I hadn&#x27;t used before. Since I was a new user, the website decided that it needed to check I wasn&#x27;t a robot and so set me a Captcha test to determine whether the user is a person or a machine.</p>
+<p><span class="para-tag">P2</span>I was presented with an image of a roadside scene over which was laid a grid. My “challenge&quot; was to click on each cell in the grid that contained a traffic sign. I did so, a bit irritated. Then I was presented with another image and another grid—also with a request to identify road signs. Like a lamb, I complied, after which the website accepted my input.</p>
+<p><span class="para-tag">P3</span>And then I realised what I had been doing was adding to a dataset for training the machine-learning software that guides self-driving cars. So, to gain access to an automated service that will benefit financially from my input, I first have to do some unpaid labour to help improve the performance of autonomous vehicles.</p>
+<p><span class="para-tag">P4</span>Neat, eh? But note also the delicious additional irony that the Captcha is described as an “automated Turing test&quot;. The Turing test was conceived, you may recall, as a way of enabling humans to determine whether a machine could respond in such a way that one couldn&#x27;t tell whether it was a human or a robot. So we have wandered into a world in which machines make us do tricks to prove that we are humans!</p>
+<p><span class="para-tag">P5</span>The strangest aspect of this unparalleled shift is how under-discussed it has been. The metaphor of the boiling frog comes to mind. Have we become so subtly conditioned by digital technology that we don&#x27;t see what&#x27;s been happening to us? Have we been conditioned to accept a world governed by “smart&quot; tech, trading convenience to the point where we become a bit like machines ourselves?</p>
+<p><span class="para-tag">P6</span>In a recent startling and thoughtful book, two scholars—Brett Frischmann , a law professor, and Evan Selinger, a philosopher—argue that the answer to that question is “yes&quot;.</p>
+<p><span class="para-tag">P7</span>And they&#x27;re right. There&#x27;s nothing technophobic （技术恐惧的） about that. We shape our tools and then our tools shape us. Technology is supposed to provide tools that serve human ends. But, as the machine-learning Captcha demonstrates, a significant proportion of digital tech now sees ( and uses) humans as means to ends that are not ours. In the process, they reduce us to the status of cheery rats running on treadmills (踏车) designed by people who do not have our interests at heart. So back to the frog metaphor. Are we smart enough to jump out before it&#x27;s too late? You don&#x27;t even have to Google it to know the answer.</p></div>
+      </details>
+      <details style="margin:8px 0;">
+        <summary>展开 · Section B 长篇原文：The History and Meaning of Colored Traffic Lights（对应 Q36–45，A–R 共 18 段）</summary>
+        <div class="details-body passage-box"><p><span class="para-tag">A)</span>Timed traffic lights are set according to schedules that are supposed to coordinate with peak traffic hours. Cities need to monitor and update signal light time schedules at least every two years to keep these systems effective. In Los Angeles, California, an ambitious project to go a step further and synchronize （使同步) every red light in Los Angeles cost over 400 million dollars. Ask a resident of the city and they are likely to agree that saving time on the road is well worth it. If implemented nationwide, synchronization could shave 10% off traffic congestion (堵塞) and 20% off air pollution. Congestion costs time, money, and lives. Big data can help improve how millions of people safely share the road. However, none of this would be possible without the traffic light!</p>
+<p><span class="para-tag">B)</span>The first traffic light was invented in London in the 1860&#x27;s, but it was hardly recognizable—or effective. It had been adapted from the railroad signal system by a railway manager, John Peak Knight, in 1868. The railroads used red gas lights at night to signal stops and green gas lights during the daytime. Knight installed a similar gas light, semaphore （臂板信号) system near London&#x27;s Westminster Bridge in December of 1868.</p>
+<p><span class="para-tag">C)</span>The life of the first traffic light signal was short-lived. A gas leak caused one of the signal lights to explode on its police officer operator within a month of being installed.</p>
+<p><span class="para-tag">D)</span>Automating traffic signals stalled after the London incident. Forty years passed before cars crowding city streets urged the development of traffic lights in the United States. London would not see another traffic light until 1929.</p>
+<p><span class="para-tag">E)</span>The United States is a car culture like no other country. Unlike most European cities that started urban planning when horses were high-tech, many cities in the United States were designed around urban sprawl, suburban tracts , and motor cars.</p>
+<p><span class="para-tag">F)</span>As traffic and cities grew, so did the race to solve growing traffic problems. The first traffic signals were semaphores. Semaphores are towers with moving arms signaling for traffic to stop or go. They could be manual or automatic. There was no consistent design. Various models were invented and put into place in cities as the need arose.</p>
+<p><span class="para-tag">G)</span>In 1912, Lester Wire was a police officer exhausted by traffic at Main Street and 200 South. He developed a manually switched stop light. The four-sided box, raised on a ten-foot pole, looked like a birdhouse and was operated manually by an officer. The officer would flip a switch to change between the dipped red and green lights.</p>
+<p><span class="para-tag">H)</span>Like the 1910 semaphore, the first electric signal used words. However, the words were no longer written on arms that raised and fell. The words “stop” or “move&quot; were on lights. The posts lit up on each of four corner-posts around an intersection (十字路口). It was not automated, though. A booth with an operator was required to flip the switches.</p>
+<p><span class="para-tag">I)</span>The system allowed police officers to move from the middle of the street to a corner. From that vantage (有利地位)，an officer could oversee the crowd. If an emergency vehicle came, the officer could flip a switch and clear the intersection by triggering all red lights. The emergency vehicle could now pass effortlessly. Finally, in San Francisco the first red and green electric light system that could be operated automatically (or manually) was introduced in 1917.</p>
+<p><span class="para-tag">J)</span>In 1920, the first three-color light system was introduced in Detroit—also known as Motor City, USA. The evolution of traffic light signals could not have a more appropriate context than Motor City. Ford Motor Company was founded in Detroit in 1903 (and other motor companies followed) . Ford made cars affordable for more common people, rather than the wealthy, by creating larger scale factory production.</p>
+<p><span class="para-tag">K)</span>Stop and go were insufficient for the new volumes of cars zooming through intersections. Streets were full of new numbers of cars in addition to delivery wagons, bustling crowds, bicycles, horse-drawn carriages , and street cars. The introduction of the cautionary yellow light helped increase driver safety , decreasing accidents that come from running red lights.</p>
+<p><span class="para-tag">L)</span>Stop lights were incredibly important in chaotic city streets. Crosswalks weren&#x27;t even introduced until 1951. The first pedestrian fatality in the United States was in 1899.</p>
+<p><span class="para-tag">M)</span>The development of the modern traffic light may have started in London, but it grew up in the United States. In Cleveland, an African-American inventor named Garrett Morgan came up with an affordable, patented traffic signal. The yellow light made intersections safer than the old stop and go system. The new design was inexpensive enough that it allowed the installation of a lot more lights.</p>
+<p><span class="para-tag">N)</span>Morgan sold the patent to General Electric—and the spread of the traffic light was green lighted. Green means go. It is that simple, but it&#x27;s still best to check both ways for oncoming traffic that may not be paying attention or is running the light. Yellow means slow down and prepare to stop. It does not mean full-throttle (全速) ahead. While you may get away with gunning it into the intersection, running a yellow can lead to tickets and dangerous accidents. Red lights are a clear and consistent warning to stop. Even where right turns are allowed on red lights, you must come to a complete stop before turning right. You must also yield to any through traffic, which has the right of way. In most states and cities, you can take a right on red unless otherwise indicated. New York City does not allow a right on red.</p>
+<p><span class="para-tag">O)</span>Red arrows mean you cannot turn right on a red in most states. The green arrow, in these cases , is the only time you can make the turn. However, you can take a right on a red arrow after a full stop in the states of Illinois, Kansas , Louisiana, Maryland, Michigan , New Hampshire , North Dakota, Oregon, South Carolina, Utah, Washington State and Wyoming.</p>
+<p><span class="para-tag">P)</span>Flashing Red is the same as a stop sign, generally used at four-way intersections where there is minimal traffic. When arriving at a flashing red light, make a full and complete stop. Flashing Red Arrows similarly mean to stop and then proceed to take the turn. Flashing Yellow lights mean yield or signal caution, like outside of a fire station. There are no all-direction flashing yellow lights , since it is prohibited in the United States. If you have a flashing yellow light, you are to yield to oncoming traffic.</p>
+<p><span class="para-tag">Q)</span>Flashing Yellow Arrows are part of a four-signal traffic light. These are used in some states after a protected green turn signal, or arrow, but before a steady yellow arrow. When a flashing yellow arrow is shown, you can take the turn after yielding to pedestrians and traffic. Steady Yellow Arrows maintain the normal yellow light caution in three-light signals , meaning to stop or prepare to stop. In a four-signal system that has a flashing yellow arrow, the steady yellow arrow is a signal that the yield period is ending. The red arrow is about to start. Vehicles should stop if safely possible. Traffic tickets are possible for running a steady yellow arrow.</p>
+<p><span class="para-tag">R)</span>Traffic light meaning is fairly consistent across the board with various deviations. Green means it&#x27;s safe to proceed (though you should still exercise caution). Yellow means caution and yield. Red means danger and stop. Always drive defensively and obey traffic signals.</p></div>
+      </details>
+    </div>
+
+    <div class="bank-bar">
+      <div class="chip-row" id="bank-ch-chips"></div>
+      <div class="chip-row" id="bank-src-chips"></div>
+      <div class="bank-meta">
+        <span id="bank-meta-text">加载题库中...</span>
+        <button class="reset-btn" id="bank-reset" type="button">重置作答记录</button>
+      </div>
+    </div>
+
+    <div id="bank-list"></div>
+    
+      <nav class="chapter-nav" aria-label="专题跳转"><a class="prev" href="drill.html"><span class="cn-dir">← 上一专题</span><span class="cn-title">✎ 写译默写实战工坊</span></a><a class="next" href="cheatsheet.html"><span class="cn-dir">下一专题 →</span><span class="cn-title">∑ 考前一页纸速查表</span></a></nav>
+    </main>
+
+    <footer class="site-footer">
+      <span>Compiled by <a href="https://github.com/CidneyAurum" target="_blank" rel="noopener">CidneyAurum</a> · CET-6 考前急救与写译表达小站</span>
+      <span>融合 2019–2026 四十套真题通用表达手册与 43 小时抢分方案</span>
+    </footer>
+  </div>
+
+  <button class="back-top" id="back-top" aria-label="回到顶部" title="回到顶部">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="assets/bank-data.js"></script>
+  <script src="assets/cet6.js"></script>
+</body>
+</html>

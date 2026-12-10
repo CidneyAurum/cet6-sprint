@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页总览 · CET-6 考前急救小站</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/cet6.css">
+</head>
+<body data-page="index">
+  <div class="reading-bar"><div class="reading-bar-fill" id="reading-fill"></div></div>
+  <div class="ambient-avatar" aria-hidden="true"></div>
+  <div class="scrim" id="scrim"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="主导航">
+    <a class="side-head" href="index.html">
+      <div class="brand-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v17H4.5A2.5 2.5 0 0 0 2 22V5.5Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v17h7.5a2.5 2.5 0 0 1 2.5 2V5.5Z"/><path d="M6 8h3M15 8h3M15 12h3" stroke="#f0a468"/></svg></div>
+      <div>
+        <div class="brand-title">CET-6 · 考前急救小站</div>
+        <div class="brand-sub">43H SPRINT · 2019–2026</div>
+      </div>
+    </a>
+
+    <nav class="side-nav">
+      <div class="side-group">
+        <div class="side-group-title">核心讲义（00–06）</div>
+        <a class="nav-link is-active" href="index.html"><span class="nav-num">00</span><span>总览与43小时剧本</span></a><a class="nav-link " href="ch01.html"><span class="nav-num">01</span><span>七年真题规律与分布</span></a><a class="nav-link " href="ch02.html"><span class="nav-num">02</span><span>26个万能作文句式库</span></a><a class="nav-link " href="ch03.html"><span class="nav-num">03</span><span>写作技巧与一招鲜模板</span></a><a class="nav-link " href="ch04.html"><span class="nav-num">04</span><span>翻译7大核心技巧与兜底</span></a><a class="nav-link " href="ch05.html"><span class="nav-num">05</span><span>翻译18句式与50高频词块</span></a><a class="nav-link " href="ch06.html"><span class="nav-num">06</span><span>阅读·听力·选词保命卡</span></a>
+      </div>
+
+      <div class="side-group">
+        <div class="side-group-title">考前交互演练工具</div>
+        <a class="nav-link " href="drill.html">
+          <span class="nav-num">✎</span><span>写译默写实战工坊</span><span class="nav-badge">10</span>
+        </a>
+        <a class="nav-link " href="bank.html">
+          <span class="nav-num">Q</span><span>避坑与真题自测库</span><span class="nav-badge">36</span>
+        </a>
+        <a class="nav-link " href="cheatsheet.html">
+          <span class="nav-num">∑</span><span>考前一页纸速查表</span><span class="nav-badge">32</span>
+        </a>
+      </div>
+      
+      <div class="side-group">
+        <div class="side-group-title">本页目录</div>
+        <a class="nav-link toc-link" href="#sprint-plan">43小时急救打卡清单</a>
+<a class="nav-link toc-link" href="#exam-timeline">12.12 考场分钟级时间轴</a>
+<a class="nav-link toc-link" href="#directory">全站讲义与工具导航</a>
+      </div>
+    </nav>
+
+    <div class="side-foot">
+      <div class="mini-progress-row">
+        <span>本页进度</span>
+        <span id="minipct">0%</span>
+      </div>
+      <div class="mini-track"><div class="mini-bar" id="minibar"></div></div>
+      <div class="side-meta">12.12 15:00 开考 · 40套真题精炼 · 目标 425+</div>
+      <a class="author-card" href="https://github.com/CidneyAurum" target="_blank" rel="noopener">
+        <img class="author-avatar" src="assets/avatar-icon.jpg" alt="CidneyAurum">
+        <div class="author-info">
+          <div class="author-name"><span>CidneyAurum</span><span>↗</span></div>
+          <div class="author-sub">GitHub · CET-6 冲刺小站</div>
+        </div>
+      </a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="打开目录" title="打开目录">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+        <div class="crumb">
+          <a href="index.html">CET-6 · 考前急救小站</a>
+          <span class="crumb-sep">/</span>
+          <span class="crumb-cur">总览与43小时剧本</span>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <a class="top-link" href="drill.html" title="写译默写实战工坊">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          <span class="top-link-label">写译工坊</span>
+        </a>
+        <a class="top-link" href="bank.html" title="避坑与真题自测库">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
+          <span class="top-link-label">自测题库</span>
+        </a>
+        <a class="top-link" href="cheatsheet.html" title="考前一页纸速查表">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span class="top-link-label">一页速查</span>
+        </a>
+        <button class="icon-btn" id="print-btn" aria-label="打印或导出 PDF" title="打印或导出 PDF">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        </button>
+        <button class="icon-btn" id="theme-btn" aria-label="切换深色模式" title="切换深色模式"></button>
+      </div>
+    </header>
+
+    <main class="page prose">
+      
+    <section class="hero">
+      <div class="hero-eyebrow">
+        CET-6 FINAL SPRINT · 2019–2026 真题提炼
+        <span class="countdown-pill" id="exam-countdown">倒计时加载中...</span>
+      </div>
+      <h1>大学英语六级 · 考前 43 小时急救与写译通用手册</h1>
+      <p class="hero-lead">
+        融合<strong>《大学英语六级写作与翻译通用表达手册（2019.06–2026.06 · 14 次考试 · 40 套真题）》</strong>与<strong>考前 43 小时高回报止损抢分方案</strong>。
+        停背词汇书、拒绝低回报内耗——聚焦<strong>写译直套句式 + 降维兜底 + 阅读倒序定位 + 听力边听边涂</strong>，稳跨 425+ 合格线。
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="ch02.html">打开 26 句式弹药库 →</a>
+        <a class="btn btn-ghost" href="drill.html">✎ 写译默写工坊</a>
+        <a class="btn btn-ghost" href="bank.html">Q 36 题自测排雷</a>
+        <a class="btn btn-ghost" href="cheatsheet.html">∑ 考前一页纸速查</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">40 套</div><div class="stat-label">2019–2026 真题核验</div></div>
+        <div class="stat"><div class="stat-num">26 + 18</div><div class="stat-label">作文与翻译通用句式</div></div>
+        <div class="stat"><div class="stat-num">50 + 8</div><div class="stat-label">高频词块与兜底译法</div></div>
+        <div class="stat"><div class="stat-num">425+</div><div class="stat-label">43 小时止损保过目标</div></div>
+      </div>
+    </section>
+
+    <div class="callout callout-warn">
+      <div class="callout-title">先止损、别慌！最后 43 小时只干 4 件直接换分的事</div>
+      <p><strong>立刻停掉 3 件零回报的事：</strong>❌ 停背任何厚单词书；❌ 绝不死磕 Section A 选词填空（只占 5%，放最后 5 分钟蒙填）；❌ 不做整套冷盲听自我折磨。</p>
+      <p><strong>只盯 4 块稳拿分：</strong>① 默熟 <strong>1 套全能三段作文骨架 + 4 个亮眼句式</strong>（锁死 75–85 分）；② 熟背 <strong>50 词块 + 18 表达 + 8 个特色词降维兜底</strong>（保住 65–75 分）；③ 阅读<strong>严格倒序</strong>（仔阅 18m → 长篇 16m → 选词 6m，冲 140–155 分）；④ 听力<strong>边听边涂卡 + 视听一致 + 不听而猜 6 原则</strong>（抢 11–13 题拿 120–140 分）。总分轻松过 425+！</p>
+    </div>
+
+    <h2 id="sprint-plan">43 小时逐时段急救打卡清单 <span class="badge badge-teal" id="checklist-progress">已打卡 0 / 10 项</span></h2>
+    <p>勾选进度自动保存在本机浏览器，按时间段逐项推进，绝不临时加戏：</p>
+    <div class="check-grid">
+      <label class="check-item">
+          <input type="checkbox" data-check-id="c01">
+          <span><span class="check-title">今晚 12.10 · 核查证件与调频耳机</span><span class="check-sub">身份证 + 准考证(备2份) + 2B铅笔/橡皮 + 黑签字笔×2 + 耳机换新电池</span></span>
+        </label>
+<label class="check-item">
+          <input type="checkbox" data-check-id="c02">
+          <span><span class="check-title">今晚 12.10 · 默熟「一招鲜」作文骨架 2 遍</span><span class="check-sub">前往 写译工坊(d01/d02) 盲打默写，控制 160–185 词零低级语法错</span></span>
+        </label>
+<label class="check-item">
+          <input type="checkbox" data-check-id="c03">
+          <span><span class="check-title">今晚 12.10 · 刷完 26 句式中的 Top 15 骨架</span><span class="check-sub">前往 专题02 勾背熟：重点盯 句式 2/6/11/14/16/17/23/24</span></span>
+        </label>
+<label class="check-item">
+          <input type="checkbox" data-check-id="c04">
+          <span><span class="check-title">今晚 12.10 · 遮英文抽测 50 个翻译词块</span><span class="check-sub">前往 专题05 开启「遮英文自测」，23:30 前务必休息</span></span>
+        </label>
+<label class="check-item">
+          <input type="checkbox" data-check-id="c05">
+          <span><span class="check-title">明天 12.11 上午 · 考场教学楼实地调频试音</span><span class="check-sub">确认广播频段与耳机音质无杂音，杜绝考场硬件事故</span></span>
+        </label>
+<label class="check-item">
+          <input type="checkbox" data-check-id="c06">
+          <span><span class="check-title">明天 12.11 上午 · 40 分钟听力节奏找回</span><span class="check-sub">练「Directions划实词 → 边听边涂 → 听糊了立刻猜不发呆」</span></span>
+        </label>
+<label class="check-item">
+          <input type="checkbox" data-check-id="c07">
+          <span><span class="check-title">明天 12.11 15:00 · 卡表做 2025.12 卷3 热身</span><span class="check-sub">作文 25m → 仔阅 18m(bank.html) → 长篇 16m → 翻译《节俭》20m</span></span>
+        </label>
+<label class="check-item">
+          <input type="checkbox" data-check-id="c08">
+          <span><span class="check-title">明天 12.11 晚 · 刷完自测库 16 道避坑排雷题</span><span class="check-sub">前往 自测题库 专刷「写译避坑排雷」直到 0 错题，22:30 睡觉</span></span>
+        </label>
+<label class="check-item">
+          <input type="checkbox" data-check-id="c09">
+          <span><span class="check-title">后天 12.12 上午 · 绝不做新题！只看一页纸</span><span class="check-sub">打开 考前一页纸速查表 扫 2 遍 Top15 写译骨架与 10 条红线</span></span>
+        </label>
+<label class="check-item">
+          <input type="checkbox" data-check-id="c10">
+          <span><span class="check-title">后天 12.12 14:30 · 准时进场、边听边涂卡</span><span class="check-sub">听力结束立即收卡1；阅读严格倒序：仔阅 → 长篇 → 选词蒙满</span></span>
+        </label>
+    </div>
+
+    <h2 id="exam-timeline">12 月 12 日（周六）考场 15:00–17:25 分钟级生死时间轴</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>考场时间</th><th>考试环节</th><th>保命操作细节（每一分钟都算好）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>15:00–15:10</strong></td><td>入场发卷</td><td>贴条形码、填准考证号和姓名；确认试题册背面作文指令（<strong>注意引号是否要求原样抄首句</strong>）。</td></tr>
+          <tr><td><strong>15:10–15:40</strong></td><td>Part I 写作<br>（30 分钟）</td><td>2 分钟三步审题 → 23 分钟套默熟骨架写满 <strong>160–185 词</strong> → <strong>5 分钟专查拼写、三单、双谓语、介词 to 接动名词</strong>。</td></tr>
+          <tr><td><strong>15:40–16:10</strong></td><td>Part II 听力<br>（30 分钟）</td><td><strong>致命红线：边听边直接涂答题卡 1！</strong> 播音结束立刻收卡 1，无额外涂卡时间；趁 Directions 疯狂划选项名词/人称；漏听果断猜，绝不发呆耽误下一题。</td></tr>
+          <tr><td><strong>16:10–16:15</strong></td><td>收答题卡 1</td><td>收完卡立刻心态清零！后面阅读 + 翻译占整卷 50%，足够翻盘稳过。</td></tr>
+          <tr><td><strong>16:15–16:55</strong></td><td>Part III 阅读<br>（40 分钟）</td><td><strong>严格倒序抢分：</strong>16:15–16:33 先做<strong>仔细阅读 Q46–55（20%）</strong>每篇 9m；16:33–16:49 再做<strong>长篇匹配 Q36–45（10%）</strong>找数字/专名；16:49–16:55 最后<strong>选词填空 Q26–35（5%）</strong>按词性蒙满涂卡。</td></tr>
+          <tr><td><strong>16:55–17:25</strong></td><td>Part IV 翻译<br>（30 分钟）</td><td>2 分钟斜杠切意群、定时态（见到「近年来」立刻锁 <code>has/have done</code>）→ 23 分钟高配+降维写满全段（<strong>绝不留空、绝不写拼音</strong>）→ 5 分钟查被动、复数、逗号拼接。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="directory">全站讲义与交互工具导航</h2>
+    <div class="card-grid">
+      <a class="card" href="ch01.html">
+          <div class="card-kicker">专题 01 · 真题透视</div>
+          <div class="card-title">七年真题规律与分布</div>
+          <div class="card-desc">统计 2019.06–2026.06 共 14 次考试 40 套真题，一表看穿首句续写 100% 霸榜与翻译五大板块。</div>
+        </a>
+<a class="card" href="ch02.html">
+          <div class="card-kicker">专题 02 · 作文弹药库</div>
+          <div class="card-title">26 个万能作文句式库</div>
+          <div class="card-desc">七大功能分类、A/B/C 实用分级、[槽位] 高亮、一键复制与背熟打卡，套上即成高分句。</div>
+        </a>
+<a class="card" href="ch03.html">
+          <div class="card-kicker">专题 03 · 写作保命</div>
+          <div class="card-title">写作技巧与一招鲜模板</div>
+          <div class="card-desc">审题三步法、150–200 词黄金三段配比、6 类中式病句对照，外加 43 小时通吃默写骨架。</div>
+        </a>
+<a class="card" href="ch04.html">
+          <div class="card-kicker">专题 04 · 翻译提分</div>
+          <div class="card-title">翻译 7 大核心技巧与兜底</div>
+          <div class="card-desc">前置定语后置、无灵主语、流水句分词、隐性被动、含蓄虚拟，以及 8 个中国特色词降维保底。</div>
+        </a>
+<a class="card" href="ch05.html">
+          <div class="card-kicker">专题 05 · 词汇自测</div>
+          <div class="card-title">翻译 18 句式与 50 高频词块</div>
+          <div class="card-desc">融合手册 18 条真题高频表达 + 50 个中国话题词块 + 6 个起手句型，支持一键「遮英文自测」。</div>
+        </a>
+<a class="card" href="ch06.html">
+          <div class="card-kicker">专题 06 · 考场抢分</div>
+          <div class="card-title">阅读·听力·选词保命卡</div>
+          <div class="card-desc">仔细阅读三步法、长篇匹配三类硬锚点、听力视听一致与不听而猜 6 原则、选词 5 分钟蒙填法。</div>
+        </a>
+<a class="card" href="drill.html">
+          <div class="card-kicker">交互工具 · 10 项实战</div>
+          <div class="card-title">写译默写实战工坊</div>
+          <div class="card-desc">内置 150–200 词实时英文词数检测与本地自动保存，支持默写万能骨架与 2025.12 卷3 作文/翻译。</div>
+        </a>
+<a class="card" href="bank.html">
+          <div class="card-kicker">交互工具 · 36 题自测</div>
+          <div class="card-title">避坑与真题自测库</div>
+          <div class="card-desc">16 道写译高频避坑排雷单选 + 2025.12 卷3 仔阅两篇 &amp; 长篇红绿灯 A–R 交互刷题（附原文与秒杀解析）。</div>
+        </a>
+<a class="card" href="cheatsheet.html">
+          <div class="card-kicker">考场外最后 10 分钟</div>
+          <div class="card-title">考前一页纸速查表</div>
+          <div class="card-desc">Top 15 作文骨架 + Top 15 翻译句型 + Top 10 避坑红线 + 考场时间轴，支持一键打印/导出 PDF。</div>
+        </a>
+    </div>
+    
+      <nav class="chapter-nav" aria-label="专题跳转"><div></div><a class="next" href="ch01.html"><span class="cn-dir">下一专题 →</span><span class="cn-title">01 · 七年真题规律与分布</span></a></nav>
+    </main>
+
+    <footer class="site-footer">
+      <span>Compiled by <a href="https://github.com/CidneyAurum" target="_blank" rel="noopener">CidneyAurum</a> · CET-6 考前急救与写译表达小站</span>
+      <span>融合 2019–2026 四十套真题通用表达手册与 43 小时抢分方案</span>
+    </footer>
+  </div>
+
+  <button class="back-top" id="back-top" aria-label="回到顶部" title="回到顶部">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  
+  <script src="assets/cet6.js"></script>
+</body>
+</html>
