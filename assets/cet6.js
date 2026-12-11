@@ -5,7 +5,7 @@
 (function () {
   "use strict";
 
-  const THEME_KEY = "cet6-sprint-theme-v1";
+  const THEME_KEY = "cet6-sprint-theme-v2";
   const BANK_KEY = "cet6-sprint-bank-state-v1";
   const DRILL_DRAFT_KEY = "cet6-sprint-drill-drafts-v1";
   const DRILL_DONE_KEY = "cet6-sprint-drill-done-v1";
@@ -25,7 +25,7 @@
     }
   }
 
-  const savedTheme = localStorage.getItem(THEME_KEY) || "light";
+  const savedTheme = localStorage.getItem(THEME_KEY) || "dark";
   applyTheme(savedTheme);
 
   const themeBtn = document.getElementById("theme-btn");
