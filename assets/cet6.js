@@ -122,10 +122,11 @@
     try { checks = JSON.parse(localStorage.getItem(CHECKLIST_KEY) || "{}"); } catch (_) {}
     const syncCheckCount = () => {
       const cntEl = document.getElementById("checklist-progress");
-      if (cntEl) {
-        const done = checkInputs.filter(i => i.checked).length;
-        cntEl.textContent = `已打卡 ${done} / ${checkInputs.length} 项`;
-      }
+      const barEl = document.getElementById("checklist-bar");
+      const done = checkInputs.filter(i => i.checked).length;
+      const pct = Math.round((done / Math.max(1, checkInputs.length)) * 100);
+      if (cntEl) cntEl.textContent = `已打卡 ${done} / ${checkInputs.length} 项（${pct}%）`;
+      if (barEl) barEl.style.width = pct + "%";
     };
     checkInputs.forEach(inp => {
       const id = inp.getAttribute("data-check-id");

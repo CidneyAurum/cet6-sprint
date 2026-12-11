@@ -1,5 +1,5 @@
 /* ==========================================================================
-   操作系统 · 期末讲义 & 机试大题突击站
+   CET-6 考前急救与写译通用表达小站
    风格：宣纸底 / 墨绿主色 / 赭石点缀 / 固定深色侧栏 / 支持深浅色与打印导出
    ========================================================================== */
 
@@ -821,7 +821,8 @@ html[data-theme="dark"] .btn-primary:hover { color: #07110f; }
 body[data-page="index"] .prose h2,
 body[data-page="cheatsheet"] .prose h2,
 body[data-page="bank"] .prose h2,
-body[data-page="bigq"] .prose h2 {
+body[data-page="drill"] .prose h2,
+body[data-page="ch02"] .prose h2 {
   border-top: none;
   padding-top: 0;
 }
@@ -829,7 +830,8 @@ body[data-page="bigq"] .prose h2 {
 body[data-page="index"] .prose h2::after,
 body[data-page="cheatsheet"] .prose h2::after,
 body[data-page="bank"] .prose h2::after,
-body[data-page="bigq"] .prose h2::after {
+body[data-page="drill"] .prose h2::after,
+body[data-page="ch02"] .prose h2::after {
   display: none;
 }
 
@@ -1640,35 +1642,45 @@ html[data-theme="dark"] .chip.is-active { color: #07110f; }
 
 
 /* ==========================================================================
-   CET-6 考前 43 小时突击与写译表达小站专属扩展样式
+   CET-6 考前急救与写译表达小站专属样式（严格对齐主色盘变量）
    ========================================================================== */
 
-body[data-page="drill"] .prose h2 { padding-left: 0; }
-body[data-page="drill"] .prose h2::after { display: none; }
+/* Hero 顶部个人徽章 + 实时倒计时行 */
+.hero-top-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
 
-/* 倒计时徽章 */
+.hero-top-row .owner-pill {
+  margin-bottom: 0;
+}
+
 .countdown-pill {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  margin-left: 10px;
-  padding: 5px 12px;
-  border-radius: 999px;
-  font-size: 12.5px;
-  font-weight: 700;
+  padding: 5px 13px;
+  border-radius: 24px;
+  font-size: 12px;
+  font-weight: 600;
   color: var(--amber);
-  background: var(--amber-soft);
-  border: 1px solid rgba(201, 107, 39, .32);
+  background: var(--ambersoft);
+  border: 1px solid color-mix(in srgb, var(--amber) 34%, transparent);
   font-family: var(--mono);
-  vertical-align: middle;
+  line-height: 1.4;
 }
+
 .countdown-pill::before {
   content: "";
   width: 7px;
   height: 7px;
   border-radius: 50%;
   background: var(--amber);
-  box-shadow: 0 0 0 3px rgba(201, 107, 39, .2);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--amber) 24%, transparent);
+  flex-shrink: 0;
 }
 
 /* [slot] 替换槽高亮 */
@@ -1676,306 +1688,577 @@ body[data-page="drill"] .prose h2::after { display: none; }
   display: inline;
   padding: 1px 6px;
   margin: 0 1px;
-  border-radius: 4px;
-  font-family: var(--mono);
-  font-size: .9em;
+  border-radius: 5px;
+  font-family: var(--sans);
+  font-size: .88em;
   font-weight: 600;
   color: var(--amber);
-  background: var(--amber-soft);
-  border: 1px dashed rgba(201, 107, 39, .42);
+  background: var(--ambersoft);
+  border: 1px dashed color-mix(in srgb, var(--amber) 45%, transparent);
+  white-space: normal;
 }
 
-/* 一键复制按钮 */
+/* 一键复制按钮与重置按钮 */
 .copy-btn {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  padding: 4px 10px;
-  border-radius: 999px;
+  padding: 4px 11px;
+  border-radius: 20px;
   border: 1px solid var(--line2);
   background: var(--surface);
   color: var(--ink2);
+  font-family: var(--sans);
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 500;
   cursor: pointer;
-  transition: border-color .15s, color .15s, background .15s;
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease;
 }
+
 .copy-btn:hover {
   border-color: var(--teal);
   color: var(--teal);
-}
-.copy-btn.is-copied {
-  border-color: var(--ok);
-  color: var(--ok);
-  background: var(--ok-soft);
+  background: var(--wash);
 }
 
-/* 26 句式卡片 */
+.copy-btn.is-copied {
+  border-color: var(--green);
+  color: var(--green);
+  background: var(--greensoft);
+  font-weight: 600;
+}
+
+.reset-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--line2);
+  background: var(--surface);
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all .15s ease;
+}
+
+.reset-btn:hover {
+  border-color: var(--red);
+  color: var(--red);
+  background: var(--redsoft);
+}
+
+/* 表格中的英文长句排版（避免 inline code 丑陋折行） */
+.table-wrap {
+  box-shadow: 0 4px 18px rgba(16, 32, 29, .035);
+}
+
+.col-nowrap {
+  white-space: nowrap;
+}
+
+.en-cell {
+  font-family: Georgia, "Times New Roman", var(--serif);
+  font-size: 14.2px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.en-bad {
+  font-family: Georgia, "Times New Roman", var(--serif);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--red);
+  background: color-mix(in srgb, var(--redsoft) 55%, transparent);
+  padding: 4px 8px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.en-good {
+  font-family: Georgia, "Times New Roman", var(--serif);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--teal2);
+  background: color-mix(in srgb, var(--greensoft) 55%, transparent);
+  padding: 4px 8px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.en-fallback {
+  font-family: Georgia, "Times New Roman", var(--serif);
+  font-size: 13.8px;
+  line-height: 1.6;
+  color: var(--ink2);
+}
+
+/* 26 句式卡片 & 翻译技巧卡片 */
 .pattern-card {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: var(--r);
-  padding: 18px 20px;
-  margin: 14px 0;
-  box-shadow: var(--sh-sm);
-  transition: border-color .16s;
+  border-left: 3px solid var(--teal);
+  border-radius: 13px;
+  padding: 20px 22px;
+  margin: 16px 0;
+  box-shadow: 0 4px 16px rgba(16, 32, 29, .035);
+  transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease;
 }
+
+.pattern-card:hover {
+  border-color: var(--line2);
+  border-left-color: var(--teal);
+  box-shadow: var(--shadow);
+}
+
+.pattern-card[data-lvl="B"] {
+  border-left-color: var(--amber);
+}
+
 .pattern-card.is-right {
-  border-left: 4px solid var(--ok);
+  border-color: color-mix(in srgb, var(--green) 48%, transparent);
+  border-left: 4px solid var(--green);
+  background: color-mix(in srgb, var(--greensoft) 18%, var(--surface));
 }
+
 .pattern-top {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 10px;
+  gap: 10px;
+  margin-bottom: 12px;
 }
+
 .pattern-badges {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
 }
-.pattern-en {
-  font-family: Georgia, "Times New Roman", serif;
+
+.pattern-title {
+  font-family: var(--serif);
   font-size: 16.5px;
-  line-height: 1.65;
-  color: var(--ink);
   font-weight: 600;
+  color: var(--ink);
+}
+
+.pattern-en {
+  font-family: Georgia, "Times New Roman", var(--serif);
+  font-size: 16.5px;
+  line-height: 1.75;
+  color: var(--ink);
+  font-weight: 500;
   background: var(--wash);
-  border: 1px dashed var(--line2);
-  border-radius: 8px;
-  padding: 11px 14px;
+  border: 1px dashed color-mix(in srgb, var(--teal) 32%, transparent);
+  border-radius: 10px;
+  padding: 13px 16px;
+  margin-bottom: 12px;
+}
+
+.pattern-meta-list {
+  display: grid;
+  gap: 7px;
   margin-bottom: 10px;
 }
+
 .pattern-zh {
   font-size: 14px;
-  color: var(--ink2);
-  margin-bottom: 8px;
-}
-.pattern-ex {
-  font-size: 13.8px;
   line-height: 1.7;
   color: var(--ink2);
-  padding: 9px 13px;
-  border-left: 3px solid var(--teal);
-  background: var(--teal-soft);
-  border-radius: 0 8px 8px 0;
-  margin-bottom: 8px;
 }
+
+.pattern-zh strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.pattern-ex {
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--ink2);
+  padding: 10px 14px;
+  border-left: 3px solid var(--teal);
+  background: color-mix(in srgb, var(--tealsoft) 55%, var(--surface));
+  border-radius: 0 9px 9px 0;
+  margin: 4px 0 10px;
+}
+
 .pattern-ex em {
   font-style: normal;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Georgia, "Times New Roman", var(--serif);
+  font-size: 14.8px;
   color: var(--ink);
 }
+
 .pattern-note {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
   font-size: 12.8px;
   color: var(--muted);
   line-height: 1.6;
 }
+
 .pattern-note strong { color: var(--amber); }
 
-/* 打卡清单网格 (index.html) */
+/* 首页打卡进度条与网格 (index.html) */
+.sec-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 34px 0 12px;
+}
+
+.sec-head-row .sec-heading {
+  margin: 0;
+}
+
+.check-progress-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--surface2);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  margin: 0 0 16px;
+}
+
+.check-progress-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--teal), var(--amber));
+  transition: width .24s ease;
+}
+
 .check-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 10px;
-  margin: 14px 0 22px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 28px;
 }
+
+@media (max-width: 780px) {
+  .check-grid { grid-template-columns: 1fr; }
+}
+
 .check-item {
   display: flex;
   align-items: flex-start;
-  gap: 10px;
-  padding: 12px 14px;
-  border-radius: var(--r-sm);
+  gap: 11px;
+  padding: 13px 15px;
+  border-radius: 11px;
   border: 1px solid var(--line);
   background: var(--surface);
   cursor: pointer;
-  transition: border-color .15s, background .15s;
+  transition: border-color .15s ease, background-color .15s ease, transform .15s ease;
 }
-.check-item:hover { border-color: var(--teal); }
+
+.check-item:hover {
+  border-color: var(--teal);
+  transform: translateY(-1px);
+}
+
 .check-item input[type="checkbox"] {
   margin-top: 3px;
   accent-color: var(--teal);
-  width: 16px;
-  height: 16px;
+  width: 17px;
+  height: 17px;
   flex-shrink: 0;
   cursor: pointer;
 }
+
 .check-item.is-checked {
-  background: var(--ok-soft);
-  border-color: rgba(27, 127, 92, .38);
+  background: var(--greensoft);
+  border-color: color-mix(in srgb, var(--green) 42%, transparent);
 }
+
 .check-item.is-checked .check-title {
   text-decoration: line-through;
   color: var(--muted);
 }
+
 .check-title {
   display: block;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--ink);
+  line-height: 1.45;
 }
+
 .check-sub {
   display: block;
   font-size: 12.5px;
   color: var(--muted);
-  margin-top: 2px;
+  margin-top: 3px;
+  line-height: 1.55;
 }
 
-/* 遮英文自测模式 (ch05.html) */
+/* 遮英文自测模式 & 50词块排版 (ch05.html) */
 .en-mask {
   cursor: pointer;
-  border-radius: 4px;
-  padding: 1px 4px;
-  transition: filter .15s, background .15s, color .15s;
-}
-body.mask-en-mode .en-mask:not(.is-revealed) {
-  background: var(--ink2);
-  color: transparent !important;
-  user-select: none;
-}
-body.mask-en-mode .en-mask:not(.is-revealed) code {
-  color: transparent !important;
-  background: transparent !important;
-}
-body.mask-en-mode .en-mask.is-revealed {
-  background: var(--ok-soft);
-  color: var(--ink);
+  border-radius: 5px;
+  padding: 1px 5px;
+  transition: filter .18s ease, background-color .18s ease, color .18s ease, opacity .18s ease;
 }
 
-/* 写译工坊实时词数提示 (drill.html) */
+body.mask-en-mode .en-mask:not(.is-revealed) {
+  background: color-mix(in srgb, var(--ink2) 16%, var(--surface2));
+  color: transparent !important;
+  text-shadow: 0 0 9px color-mix(in srgb, var(--ink) 55%, transparent);
+  user-select: none;
+}
+
+body.mask-en-mode .en-mask:not(.is-revealed) * {
+  color: transparent !important;
+  background: transparent !important;
+  border-color: transparent !important;
+}
+
+body.mask-en-mode .en-mask:not(.is-revealed):hover {
+  background: var(--ambersoft);
+}
+
+body.mask-en-mode .en-mask.is-revealed {
+  background: var(--greensoft);
+  color: var(--ink);
+  text-shadow: none;
+}
+
+.vocab-list {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.vocab-list li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6px 12px;
+  padding: 7px 0;
+  margin: 0 !important;
+  border-bottom: 1px dashed var(--line);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+.vocab-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.vocab-zh {
+  font-weight: 600;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+
+.vocab-en {
+  font-family: Georgia, "Times New Roman", var(--serif);
+  font-size: 14px;
+  color: var(--teal2);
+  text-align: right;
+}
+
+/* 写译工坊排版增强 (drill.html) */
+.drill-prompt-box {
+  margin: 10px 0 12px;
+  padding: 12px 15px;
+  border-radius: 9px;
+  background: var(--surface2);
+  border-left: 3px solid var(--amber);
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--ink2);
+}
+
+body[data-page="drill"] .bigq-editor {
+  font-family: Georgia, "Times New Roman", var(--sans);
+  font-size: 15px;
+  line-height: 1.85;
+  min-height: 148px;
+  padding: 14px 16px;
+}
+
+body[data-page="drill"] .bigq-editor:focus {
+  box-shadow: 0 0 0 3px var(--tealsoft);
+}
+
 .word-count {
   display: inline-flex;
   align-items: center;
-  padding: 4px 10px;
-  border-radius: 999px;
+  padding: 4px 12px;
+  border-radius: 20px;
   font-size: 12.5px;
   font-family: var(--mono);
   color: var(--muted);
   background: var(--wash);
   border: 1px solid var(--line);
 }
+
 .word-count.wc-ok {
-  color: var(--ok);
-  background: var(--ok-soft);
-  border-color: rgba(27, 127, 92, .38);
-  font-weight: 700;
+  color: var(--green);
+  background: var(--greensoft);
+  border-color: color-mix(in srgb, var(--green) 42%, transparent);
+  font-weight: 600;
 }
+
 .word-count.wc-warn {
   color: var(--amber);
-  background: var(--amber-soft);
-  border-color: rgba(201, 107, 39, .38);
-  font-weight: 700;
+  background: var(--ambersoft);
+  border-color: color-mix(in srgb, var(--amber) 42%, transparent);
+  font-weight: 600;
 }
+
 .drill-toolbar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  margin-top: 8px;
+  margin-top: 10px;
 }
 
-/* 长篇匹配 A-R 按钮网格 (bank.html) */
+/* 长篇匹配 A-R 按钮网格 & 真题英文原文 (bank.html) */
 .match-grid {
   display: grid;
   grid-template-columns: repeat(9, minmax(0, 1fr));
-  gap: 6px;
+  gap: 7px;
   margin-top: 12px;
 }
+
 @media (max-width: 640px) {
   .match-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 }
+
 .match-btn {
-  padding: 8px 4px;
-  border-radius: 7px;
+  padding: 9px 4px;
+  border-radius: 8px;
   border: 1px solid var(--line2);
   background: var(--surface);
   color: var(--ink);
   font-family: var(--mono);
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
   cursor: pointer;
-  transition: border-color .15s, background .15s, color .15s;
+  transition: all .14s ease;
 }
+
 .match-btn:hover:not(:disabled) {
   border-color: var(--teal);
-  background: var(--teal-soft);
+  background: var(--wash);
   color: var(--teal);
-}
-.match-btn:disabled { cursor: default; }
-.match-btn.is-correct {
-  border-color: var(--ok);
-  background: var(--ok-soft);
-  color: var(--ok);
-}
-.match-btn.is-wrong-pick {
-  border-color: var(--bad);
-  background: var(--bad-soft);
-  color: var(--bad);
+  transform: translateY(-1px);
 }
 
-/* 真题英文原文卡片 (bank.html) */
+.match-btn:disabled { cursor: default; }
+
+.match-btn.is-correct {
+  border-color: var(--green);
+  background: var(--greensoft);
+  color: var(--green);
+}
+
+.match-btn.is-wrong-pick {
+  border-color: var(--red);
+  background: var(--redsoft);
+  color: var(--red);
+}
+
 .passage-box {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 14.8px;
-  line-height: 1.78;
+  font-family: Georgia, "Times New Roman", var(--serif);
+  font-size: 15.2px;
+  line-height: 1.85;
   color: var(--ink);
-  max-height: 460px;
+  max-height: 480px;
   overflow-y: auto;
-  padding-right: 6px;
+  padding: 16px 20px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line2) transparent;
 }
+
 .passage-box p {
-  margin: 0 0 11px;
+  margin: 0 0 13px;
+  text-align: justify;
 }
+
 .passage-box .para-tag {
   display: inline-block;
-  min-width: 24px;
+  padding: 1px 7px;
+  border-radius: 5px;
   font-family: var(--mono);
-  font-size: 12.5px;
-  font-weight: 700;
-  color: var(--teal);
-  margin-right: 6px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--teal2);
+  background: var(--tealsoft);
+  margin-right: 8px;
+  vertical-align: 1px;
 }
 
-/* 对比双栏卡片 (高分 vs 低保 / 避坑 vs 正确) */
+/* 对比双栏卡片 (ch06 / ch04) */
 .duo-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin: 14px 0 18px;
+  gap: 14px;
+  margin: 16px 0 22px;
 }
+
 @media (max-width: 720px) {
   .duo-grid { grid-template-columns: 1fr; }
 }
+
 .duo-box {
   border: 1px solid var(--line);
-  border-radius: var(--r-sm);
-  padding: 14px 16px;
+  border-radius: 12px;
+  padding: 18px 20px;
   background: var(--surface);
+  box-shadow: 0 4px 16px rgba(16, 32, 29, .03);
 }
-.duo-box.is-bad { border-top: 3px solid var(--bad); }
-.duo-box.is-good { border-top: 3px solid var(--ok); }
+
+.duo-box.is-bad { border-top: 3px solid var(--red); }
+.duo-box.is-good { border-top: 3px solid var(--green); }
 .duo-box.is-amber { border-top: 3px solid var(--amber); }
+
 .duo-box h4 {
-  margin: 0 0 8px;
-  font-size: 13.5px;
-  color: var(--ink);
-}
-.duo-box p {
-  margin: 0 0 6px;
-  font-size: 13.5px;
-  line-height: 1.65;
-}
-.duo-box .en-line {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 14.5px;
+  font-family: var(--serif);
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 600;
   color: var(--ink);
 }
 
+.duo-box p {
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 1.72;
+  color: var(--ink2);
+}
+
+.duo-box p:last-child { margin-bottom: 0; }
+
+/* 速查卡微调 (cheatsheet.html) */
+.sheet-dot.amber { background: var(--amber); }
+.sheet-head .copy-btn { margin-left: auto; }
+.sheet .fx-line {
+  font-family: Georgia, "Times New Roman", var(--serif);
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: var(--ink);
+  margin-bottom: 0;
+}
+
 @media print {
-  .copy-btn, .countdown-pill, #mask-en-btn { display: none !important; }
+  .copy-btn, .countdown-pill, .reset-btn, #mask-en-btn, .check-progress-track { display: none !important; }
   .passage-box { max-height: none !important; overflow: visible !important; }
+  .pattern-card { break-inside: avoid; box-shadow: none !important; }
 }
